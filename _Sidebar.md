@@ -1,6 +1,6 @@
 * [Home](https://github.com/cpriego/valet-linux/wiki)
 * [Getting Started](https://github.com/cpriego/valet-linux/wiki/Getting-Started)
-* [Daily Usage](https://github.com/cpriego/valet-linux/wiki/Daily-Usage)
+* [How to use](https://github.com/cpriego/valet-linux/wiki/How-to-Use)
 * [Requirements: Ubuntu](https://github.com/cpriego/valet-linux/wiki/Requirements:%20Ubuntu)
 * [Requirements: Fedora](https://github.com/cpriego/valet-linux/wiki/Requirements:%20Fedora)
 * [Requirements: Arch](https://github.com/cpriego/valet-linux/wiki/Requirements:%20Arch)

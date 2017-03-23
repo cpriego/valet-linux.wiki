@@ -6,7 +6,6 @@ In other words, a blazing fast Laravel development environment that uses roughly
 
 Out of the box, Valet support includes, but is not limited to:
 
-<div class="content-list" markdown="1">
 - [Laravel](https://laravel.com)
 - [Lumen](https://lumen.laravel.com)
 - [Symfony](https://symfony.com)
@@ -18,7 +17,6 @@ Out of the box, Valet support includes, but is not limited to:
 - [Statamic](https://statamic.com)
 - [Jigsaw](http://jigsaw.tighten.co)
 - Static HTML
-</div>
 
 However, you may extend Valet with your own [custom drivers](https://laravel.com/docs/5.4/valet#custom-valet-drivers).
 

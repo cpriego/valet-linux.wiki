@@ -1,10 +1,10 @@
 ### Contents
-<a href="#valet-install">Why can't I run `valet install`?</a>
-<a href="#database">What about the Database?</a>
-<a href="#ssl">Why do I get certificate errors after securing a site?</a>
-<a href="#config-files">What files does Valet _Linux_ change?</a>
-<a href="#network-connection">Why is my network connection dropped after installing or changing the TLD?</a>
-<a href="#tips">Any other tips?</a>
+[Why can't I run `valet install`?](#valet-install)
+[What about the Database?](#database)
+[Why do I get certificate errors after securing a site?](#ssl)
+[What files does Valet _Linux_ change?](#config-files)
+[Why is my network connection dropped after installing or changing the TLD](#network-connection)
+[Any other tips?](#tips)
 
 -------------------------------------------------------------------------------
 
