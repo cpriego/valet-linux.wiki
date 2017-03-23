@@ -1,5 +1,3 @@
-## Sudo and the $HOME environment variable
-
 Valet *Linux* expects a `sudo` user with the `$HOME` environment variable set.
 
 To set the `$HOME` environment variable when using `sudo`: 
