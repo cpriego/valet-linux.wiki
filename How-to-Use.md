@@ -6,7 +6,7 @@ Once Valet is installed, you're ready to start serving sites. Valet provides two
 <a name="the-park-command"></a>
 **The `park` Command**
 
-- Create a new directory on your Mac by running something like `mkdir ~/Sites`. Next, `cd ~/Sites` and run `valet park`. This command will register your current working directory as a path that Valet should search for sites.
+- Create a new directory on your machine by running something like `mkdir ~/Sites`. Next, `cd ~/Sites` and run `valet park`. This command will register your current working directory as a path that Valet should search for sites.
 - Next, create a new Laravel site within this directory: `laravel new blog`.
 - Open `http://blog.dev` in your browser.
 
