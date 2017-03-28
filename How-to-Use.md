@@ -25,6 +25,40 @@ To see a listing of all of your linked directories, run the `valet links` comman
 
 > You can use `valet link` to serve the same project from multiple (sub)domains. To add a subdomain or another domain to your project run `valet link subdomain.app-name` from the project folder.
 
+<a name="changing-tld"></a>
+**Changing domain TLD**
+
+After installation all valet sites are assigned the `.dev` TLD, so if you have a folder named `foo` it will have the `foo.dev` URL.
+
+If you would like to change the TLD for all your valet sites use the `domain` command.
+
+To change the domain TLD to `.app` simply run:
+```
+valet domain .app
+```
+
+To see current TLD assigned just run the command without options:
+```
+valet domain
+```
+
+<a name="changing-port"></a>
+**Changing Valet's Nginx port**
+
+Valet, by default, binds Nginx to port `80`. That's usually not a problem since it is usually free. But if you installed another Web server (like Apache) prior Valet changes are that port is no longer available.
+
+If that's the case you can use the `port` command.
+
+To change Valet's Nginx port to `8888` run:
+```
+valet port 8888
+```
+
+To see the configured port run:
+```
+valet port
+```
+
 <a name="securing-sites"></a>
 **Securing Sites With TLS**
 
