@@ -45,7 +45,7 @@ valet domain
 <a name="changing-port"></a>
 **Changing Valet's Nginx port**
 
-Valet, by default, binds Nginx to port `80`. That's usually not a problem since it is usually free. But if you installed another Web server (like Apache) prior Valet changes are that port is no longer available.
+Valet, by default, binds Nginx to port `80`. That's rarely a problem for that port is usually free. But, if you installed another Web server (like Apache) prior Valet, chances are that port is no longer available.
 
 If that's the case you can use the `port` command.
 
