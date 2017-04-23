@@ -4,6 +4,10 @@ Please review your system specific requirements **before installing** and rememb
 
 ## Installation
 
+### WARNING
+
+Please **do not, under any circumstance, install valet with root OR the `sudo` command**. Kittens could die.
+
 1. Install Valet with Composer via `composer global require cpriego/valet-linux`.
 2. Run the `valet install` command. This will configure and install Valet and DnsMasq, and register Valet's daemon to launch when your system starts.
 

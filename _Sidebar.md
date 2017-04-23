@@ -5,5 +5,4 @@
 * [Requirements: Fedora](https://github.com/cpriego/valet-linux/wiki/Requirements:%20Fedora)
 * [Requirements: Arch](https://github.com/cpriego/valet-linux/wiki/Requirements:%20Arch)
 * [Upgrade to Valet 2](https://github.com/cpriego/valet-linux/wiki/Upgrade-to-Valet-2)
-* [Sudo and the $HOME Environment Variable](https://github.com/cpriego/valet-linux/wiki/Sudo-and-the-HOME-Environment-Variable)
 * [F.A.Q.](https://github.com/cpriego/valet-linux/wiki/FAQ)
