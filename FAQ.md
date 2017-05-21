@@ -1,5 +1,6 @@
 ### Contents
 * [Why can't I run `valet install`?](#why-cant-i-run-valet-install)
+* [Where can I find the log files?](#where-can-i-find-the-log-files)
 * [Valet home directory is inside /root](#valet-home-directory-is-inside-root)
 * [`valet install` PHP Fatal error: Uncaught ReflectionException](#valet-install-php-fatal-error-uncaught-reflectionexception)
 * [What about the Database?](#what-about-the-database)
@@ -26,6 +27,13 @@ test -d ~/.composer && bash ~/.composer/vendor/bin/valet install || bash ~/.conf
 You should not run Valet as `root` user. It must be run with a `sudo` user with the `$HOME` environment set.
 
 Please refer to this [wiki page](https://github.com/cpriego/valet-linux/wiki/Sudo-and-the-HOME-Environment-Variable) to fix it.
+
+
+## Where can I find the log files?
+
+Valet places its log files inside the `$HOME/.valet/Log` folder.
+
+You will also find all of the Valet configuration files in the `$HOME/.valet` directory.
 
 
 ## `valet install` PHP Fatal error: Uncaught ReflectionException
