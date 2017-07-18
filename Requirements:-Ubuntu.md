@@ -1,7 +1,7 @@
 ## Requirements for Ubuntu and derivates
 
  - Ubuntu >= 14.04
- - OS dependencies: `sudo apt-get install libnss3-tools jq xsel`
+ - OS dependencies: `sudo apt-get install network-manager libnss3-tools jq xsel`
  - PHP >= 5.6
  - PHP dependencies: `php*-cli php*-curl php*-mbstring php*-mcrypt php*-xml php*-zip`
  - Optional PHP Packages: `php*-sqlite3 php*-mysql php*-pgsql`
